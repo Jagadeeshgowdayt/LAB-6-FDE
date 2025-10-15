@@ -1,0 +1,21 @@
+name,email
+John Doe,john.doe@example.com
+  Jane Smith  ,  JANE.SMITH@EXAMPLE.COM  
+Bob Johnson,bob@invalid
+Alice Williams,alice.williams@example.com
+  ,missing.name@example.com
+Charlie Brown,charlie.brown@example.com
+David Lee,DAVID.LEE@EXAMPLE.COM
+  Emma Davis  ,emma.davis@example.com  
+,another.missing@example.com
+Frank Miller,frank.miller@
+George Wilson,george.wilson@example.com
+  Helen Taylor  ,  helen.taylor@example.com
+Invalid Entry,not-an-email
+Isabel Martinez,isabel.martinez@example.com
+  Jack Anderson  ,JACK.ANDERSON@EXAMPLE.COM  
+Kate Thomas,kate.thomas@example.com
+,no.name@example.com
+Larry Jackson,larry@
+Mary White,mary.white@example.com
+  Nathan Harris  ,  NATHAN.HARRIS@EXAMPLE.COM  
