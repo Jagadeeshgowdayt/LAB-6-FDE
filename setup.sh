@@ -72,12 +72,11 @@ echo "This may take 2-3 minutes..."
 MAX_RETRIES=60
 RETRY_COUNT=0
 while [ $RETRY_COUNT -lt $MAX_RETRIES ]; do
-    if docker compose ps | grep -q "airflow-webserver.*running"; then
-        if curl -s http://localhost:8080/health > /dev/null 2>&1; then
-            echo ""
-            echo "✅ Airflow webserver is ready!"
-            break
-        fi
+    # Check if webserver responds to health check
+    if curl -s http://localhost:8080/health > /dev/null 2>&1; then
+        echo ""
+        echo "✅ Airflow webserver is ready!"
+        break
     fi
     RETRY_COUNT=$((RETRY_COUNT+1))
     echo -n "."

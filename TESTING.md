@@ -11,7 +11,11 @@ This document explains how to test the ETL pipeline and what to expect.
 ./setup.sh
 
 # Or manually
-echo "AIRFLOW_UID=$(id -u)" > .env  # Linux/Mac
+# Linux/Mac
+echo "AIRFLOW_UID=$(id -u)" > .env
+# Windows or if id command not available
+# echo "AIRFLOW_UID=50000" > .env
+
 docker compose up -d
 ```
 
